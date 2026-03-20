@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login - Mobile Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="login-card">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <p>Don't have an account? <a href="signup.html">Signup</a></p>
+</div>
+<script src="js/auth.js"></script>
+<script>
+document.getElementById("loginBtn").addEventListener("click", login);
+</script>
+</body>
+</html>
